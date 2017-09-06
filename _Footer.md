@@ -1,1 +1,1 @@
-![vidnix coin](https://twitter.com/vidnixcoin)
+![](https://twitter.com/vidnixcoin)
