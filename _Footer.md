@@ -1,1 +1,1 @@
-![](https://twitter.com/vidnixcoin)
+![](https://scontent.fvga1-1.fna.fbcdn.net/v/t31.0-8/21316119_841725732675280_187670827971265611_o.png?oh=7375b2c95b76e6748e751da8066b5798&oe=5A21513D)
