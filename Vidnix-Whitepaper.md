@@ -64,4 +64,4 @@ Importantly, contracts do not require hosts to download entire blockchain on the
 
 Eathen V Davies Pronto Inc. [Eathen@vidnix.io](Eathen@vidnix.io)  
 Steffen Walderman Pronto Inc. [Steffen@vidnix.io](Steffen@vidnix.io)  
-Oksana Seredniak Pronto Inc. [Steffen@vidnix.io](Steffen@vidnix.io)
+Oksana Seredniak Pronto Inc. [Oksana@vidnix.io](Oksana@vidnix.io)
